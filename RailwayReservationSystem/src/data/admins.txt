@@ -1,0 +1,10 @@
+admin,admin123,System Admin,admin@railway.com
+rahul,rahul456,Rahul Sharma,rahul.sharma@railway.com
+priya,priya789,Priya Patel,priya.patel@railway.com
+amit,amit321,Amit Kumar,amit.kumar@railway.com
+sneha,sneha654,Sneha Reddy,sneha.reddy@railway.com
+vikram,vikram987,Vikram Singh,vikram.singh@railway.com
+neha,neha123,Neha Gupta,neha.gupta@railway.com
+arjun,arjun456,Arjun Mehta,arjun.mehta@railway.com
+deepa,deepa789,Deepa Nair,deepa.nair@railway.com
+kiran,kiran321,Kiran Joshi,kiran.joshi@railway.com

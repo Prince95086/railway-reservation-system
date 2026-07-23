@@ -1,0 +1,15 @@
+12345,Rajdhani Express,Delhi,Mumbai,100,500.0
+23456,Shatabdi Express,Delhi,Chandigarh,80,350.0
+34567,Duronto Express,Mumbai,Chennai,120,600.0
+45678,Jan Shatabdi,Kolkata,Delhi,150,450.0
+56789,Garib Rath,Delhi,Jhansi,200,300.0
+67890,Deccan Express,Mumbai,Hyderabad,90,400.0
+78901,Karnataka Express,Delhi,Bengaluru,110,550.0
+89012,Chennai Express,Chennai,Delhi,130,500.0
+90123,Howrah Express,Kolkata,Mumbai,140,580.0
+01234,Punjab Mail,Delhi,Amritsar,95,280.0
+11111,Coromandel Express,Kolkata,Chennai,150,650.0
+22222,Ahmedabad Express,Delhi,Ahmedabad,120,420.0
+33333,Jaipur Express,Delhi,Jaipur,100,320.0
+44444,Mumbai Express,Pune,Mumbai,110,380.0
+55555,Goa Express,Mumbai,Goa,130,550.0

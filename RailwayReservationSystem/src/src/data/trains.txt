@@ -1,0 +1,3 @@
+12345,Rajdhani Express,Delhi,Mumbai,100,500.0
+23456,Shatabdi Express,Delhi,Chandigarh,80,350.0
+34567,Duronto Express,Mumbai,Chennai,120,600.0
